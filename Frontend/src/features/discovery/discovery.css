@@ -1,0 +1,1130 @@
+.discovery-shell {
+  width: min(1180px, calc(100% - 72px));
+  min-height: 100vh;
+  margin: 0 auto;
+  padding-bottom: 48px;
+}
+
+.discovery-header {
+  min-height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.discovery-header .MuiButton-root {
+  color: #315744;
+  text-transform: none;
+}
+
+.discovery-heading {
+  padding: 18px 0 30px;
+}
+
+.discovery-kicker {
+  color: #b77757;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 0.14em;
+}
+
+.discovery-heading h1 {
+  max-width: 720px;
+  margin: 10px 0 8px;
+  color: #263a2f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(36px, 5vw, 58px);
+  font-weight: 500;
+  letter-spacing: -0.05em;
+  line-height: 1.08;
+}
+
+.discovery-heading p {
+  margin: 0;
+  color: #758279;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.discovery-primary-search {
+  display: grid;
+  grid-template-columns: minmax(140px, 0.75fr) minmax(220px, 1.25fr) auto auto;
+  align-items: start;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid #e6ebe4;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 12px 32px rgba(37, 59, 47, 0.04);
+}
+
+.discovery-primary-search .MuiInputBase-root {
+  min-height: 54px;
+  font-size: 13px;
+}
+
+.discovery-primary-search .MuiInputLabel-root {
+  font-size: 13px;
+}
+
+.discovery-primary-search .MuiFormHelperText-root {
+  margin-left: 3px;
+  font-size: 10px;
+}
+
+.discovery-filter-button.MuiButton-root,
+.discovery-search-button.MuiButton-root {
+  min-height: 54px;
+  white-space: nowrap;
+}
+
+.discovery-filter-button.MuiButton-root {
+  border-color: #dce5dc;
+  color: #315744;
+}
+
+.filter-count {
+  min-width: 20px;
+  height: 20px;
+  display: inline-grid;
+  place-items: center;
+  margin-left: 7px;
+  border-radius: 50%;
+  background: #edf3ee;
+  color: #244c3c;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.currency-prefix {
+  margin-right: 7px;
+  color: #718078;
+}
+
+.discovery-search-button.MuiButton-root {
+  padding: 0 17px;
+  background: #244c3c;
+}
+
+.discovery-search-button.MuiButton-root:hover {
+  background: #17382c;
+}
+
+.room-details-link.MuiButton-root {
+  margin-top: 12px;
+  color: #315744;
+  font-size: 11px;
+  text-transform: none;
+}
+
+.room-details-link.MuiButton-contained {
+  width: 100%;
+  background: #244c3c;
+  color: #fff;
+}
+
+.room-details-link.MuiButton-contained:hover {
+  background: #17382c;
+}
+
+.property-rent-range {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+  gap: 4px 8px;
+  margin-top: 16px;
+}
+
+.property-rent-range > span {
+  color: #78857d;
+  font-size: 10px;
+}
+
+.property-rent-range > strong {
+  color: #244c3c;
+  font-size: 18px;
+  text-align: right;
+}
+
+.property-rent-range > small {
+  grid-column: 2;
+  color: #8a958d;
+  font-size: 10px;
+  text-align: right;
+}
+
+.property-listing-card .room-meta {
+  margin-top: 14px;
+}
+
+.property-listing-card .room-card-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.property-listing-card .room-details-link {
+  margin-top: 17px;
+}
+
+.booking-request-dialog .MuiDialog-paper {
+  border-radius: 18px;
+}
+
+.booking-request-content {
+  display: grid;
+  gap: 16px;
+}
+
+.booking-request-intro {
+  margin: 0;
+  color: #758279;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.booking-request-fields {
+  display: grid;
+  gap: 14px;
+  padding-top: 4px;
+}
+
+.booking-request-fields .MuiInputBase-root {
+  font-size: 13px;
+}
+
+.booking-request-estimate {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 6px 12px;
+  padding: 14px;
+  border-radius: 12px;
+  background: #f2f5f0;
+  color: #52685a;
+  font-size: 12px;
+}
+
+.booking-request-estimate strong {
+  color: #244c3c;
+}
+
+.booking-request-estimate small {
+  grid-column: 1 / -1;
+  color: #7d8981;
+  font-size: 10px;
+}
+
+.booking-request-reference {
+  margin: 14px 0 0;
+  color: #66776c;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.property-back-link.MuiButton-root {
+  margin: -2px 0 16px;
+  color: #315744;
+  text-transform: none;
+}
+
+.property-detail-overview {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 30px;
+  padding: 22px;
+  border: 1px solid #e6ebe4;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 12px 35px rgba(37, 59, 47, 0.045);
+}
+
+.property-detail-image {
+  position: relative;
+  min-height: 340px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 15px;
+  background:
+    radial-gradient(ellipse at 82% 15%, rgba(218, 174, 137, 0.36), transparent 34%),
+    linear-gradient(140deg, #dce7dc, #edf0e8);
+  color: #6a8971;
+}
+
+.property-detail-image > img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+}
+
+.property-detail-image > svg {
+  width: 68px;
+  height: 68px;
+}
+
+.property-image-count {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  padding: 6px 10px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.94);
+  color: #52685a;
+  font-size: 10px;
+}
+
+.property-detail-summary {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.property-detail-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.property-detail-tags .MuiChip-root {
+  color: #536b5b;
+  font-size: 10px;
+}
+
+.property-detail-summary h1 {
+  margin: 14px 0 8px;
+  color: #263a2f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+}
+
+.property-detail-location {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0;
+  color: #52685a;
+  font-size: 13px;
+}
+
+.property-detail-location svg {
+  flex: 0 0 auto;
+  color: #b77757;
+}
+
+.property-detail-address,
+.property-detail-description {
+  margin: 12px 0 0;
+  color: #758279;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.property-verified-date {
+  margin: 16px 0 0;
+  color: #879289;
+  font-size: 10px;
+}
+
+.property-detail-section {
+  margin-top: 34px;
+}
+
+.property-detail-section > h2,
+.property-detail-section .results-heading h2 {
+  margin: 0;
+  color: #263a2f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 27px;
+  font-weight: 500;
+}
+
+.property-amenities {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 15px;
+}
+
+.property-amenities .MuiChip-root {
+  border-color: #e2e9e1;
+  color: #52685a;
+}
+
+.property-rules {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 15px 0 0;
+}
+
+.property-rules > div {
+  padding: 13px 15px;
+  border: 1px solid #e6ebe4;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.property-rules dt {
+  color: #879289;
+  font-size: 10px;
+}
+
+.property-rules dd {
+  margin: 5px 0 0;
+  color: #405748;
+  font-size: 12px;
+}
+
+.property-room-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.property-room-listing-header {
+  padding: 18px 0 8px;
+}
+
+.property-room-listing-header h1 {
+  margin: 12px 0 8px;
+  color: #263a2f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+}
+
+.property-room-listing-header .property-detail-description {
+  max-width: 720px;
+}
+
+.property-room-card .room-card-image {
+  height: 180px;
+}
+
+.photo-gallery {
+  margin: 0 0 28px;
+}
+
+.photo-gallery-main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 12px;
+}
+
+.photo-gallery-preview {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 14px;
+  background: #e7ece5;
+  cursor: zoom-in;
+}
+
+.photo-gallery-preview img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 180ms ease;
+}
+
+.photo-gallery-preview:hover img,
+.photo-gallery-preview:focus-visible img {
+  transform: scale(1.035);
+}
+
+.photo-gallery-preview span {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 9px;
+  border-radius: 16px;
+  background: rgba(25, 39, 31, 0.78);
+  color: #fff;
+  font-size: 11px;
+}
+
+.photo-gallery-count {
+  margin: 8px 0 0;
+  color: #758279;
+  font-size: 12px;
+}
+
+.photo-gallery-attribution {
+  margin: 8px 0 0;
+  color: #758279;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.photo-gallery-attribution a {
+  color: #52715c;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.photo-gallery-empty {
+  display: none;
+}
+
+.photo-gallery-dialog .MuiDialog-paper {
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.photo-gallery-dialog-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.photo-gallery-source {
+  display: block;
+  margin-top: 5px;
+  color: #52715c;
+  font-size: 12px;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+.photo-gallery-dialog-content {
+  display: grid;
+  min-height: 200px;
+  place-items: center;
+  padding: 0 20px 20px !important;
+  background: #171b18;
+}
+
+.photo-gallery-dialog-content img {
+  display: block;
+  width: 100%;
+  max-height: min(78vh, 900px);
+  object-fit: contain;
+}
+
+.room-detail-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 30px;
+  padding: 22px;
+  border: 1px solid #e6ebe4;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 12px 35px rgba(37, 59, 47, 0.045);
+}
+
+.room-detail-main-image {
+  position: relative;
+  min-height: 400px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 15px;
+  background:
+    radial-gradient(ellipse at 82% 15%, rgba(218, 174, 137, 0.36), transparent 34%),
+    linear-gradient(140deg, #dce7dc, #edf0e8);
+  color: #6a8971;
+}
+
+.room-detail-main-image > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.room-detail-main-image > svg {
+  width: 68px;
+  height: 68px;
+}
+
+.room-detail-thumbnails {
+  display: flex;
+  gap: 9px;
+  margin-top: 10px;
+  overflow-x: auto;
+}
+
+.room-detail-thumbnail {
+  width: 76px;
+  height: 60px;
+  flex: 0 0 auto;
+  padding: 0;
+  overflow: hidden;
+  border: 2px solid transparent;
+  border-radius: 9px;
+  background: #edf0e8;
+  cursor: pointer;
+}
+
+.room-detail-thumbnail[aria-pressed="true"] {
+  border-color: #315744;
+}
+
+.room-detail-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.room-detail-summary {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.room-detail-summary h1 {
+  margin: 14px 0 8px;
+  color: #263a2f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(30px, 3.8vw, 42px);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+}
+
+.room-detail-property-link {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0;
+  color: #52685a;
+  font-size: 12px;
+}
+
+.room-detail-property-link svg {
+  flex: 0 0 auto;
+  color: #b77757;
+}
+
+.room-detail-property-link a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.room-detail-property-link a:hover {
+  text-decoration: underline;
+}
+
+.room-detail-number,
+.room-detail-property-description,
+.room-available-date {
+  margin: 10px 0 0;
+  color: #758279;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.room-detail-vacancy {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.room-detail-vacancy > div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 12px 8px;
+  border: 1px solid #e6ebe4;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.room-detail-vacancy strong {
+  color: #244c3c;
+  font-size: 18px;
+}
+
+.room-detail-vacancy span {
+  color: #78857d;
+  font-size: 9px;
+}
+
+.room-detail-pricing {
+  width: 100%;
+  display: grid;
+  gap: 10px;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #edf0ea;
+}
+
+.room-detail-pricing > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.room-detail-pricing span {
+  color: #78857d;
+  font-size: 11px;
+}
+
+.room-detail-pricing strong {
+  color: #244c3c;
+  font-size: 13px;
+  text-align: right;
+}
+
+.room-booking-action.MuiButton-root {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 18px;
+  background: #244c3c;
+  text-transform: none;
+}
+
+.room-booking-action.MuiButton-root:hover {
+  background: #17382c;
+}
+
+.room-detail-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 15px;
+}
+
+.room-detail-property-description {
+  margin-top: 12px;
+}
+
+.active-filter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 12px;
+}
+
+.active-filter-chips:empty {
+  display: none;
+}
+
+.active-filter-chips .MuiChip-root {
+  height: 25px;
+  border: 1px solid #e2e9e1;
+  background: #f7f9f5;
+  color: #52685a;
+  font-size: 10px;
+}
+
+.discovery-filter-drawer .MuiDrawer-paper {
+  width: min(420px, 100vw);
+  border-radius: 20px 0 0 20px;
+  background: #fbfcf9;
+}
+
+.filter-drawer-content {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 28px;
+}
+
+.filter-drawer-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #e7ece5;
+}
+
+.filter-drawer-header h2 {
+  margin: 7px 0 0;
+  color: #263a2f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 30px;
+  font-weight: 500;
+}
+
+.filter-drawer-header .MuiIconButton-root {
+  color: #68786d;
+}
+
+.filter-drawer-fields {
+  display: grid;
+  gap: 20px;
+  padding-top: 26px;
+}
+
+.filter-drawer-fields .MuiInputBase-root {
+  min-height: 54px;
+  background: #fff;
+  font-size: 13px;
+}
+
+.filter-drawer-fields .MuiInputLabel-root {
+  font-size: 13px;
+}
+
+.filter-drawer-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid #e7ece5;
+}
+
+.filter-drawer-actions .MuiButton-root {
+  min-height: 48px;
+  text-transform: none;
+}
+
+.filter-drawer-actions .MuiButton-contained {
+  flex: 1;
+  background: #244c3c;
+}
+
+.filter-drawer-actions .MuiButton-contained:hover {
+  background: #17382c;
+}
+
+.discovery-alert {
+  margin-top: 20px;
+}
+
+.discovery-loading,
+.discovery-empty {
+  min-height: 240px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #78857d;
+  text-align: center;
+}
+
+.discovery-empty {
+  border: 1px dashed #dce5dc;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.discovery-empty > svg {
+  color: #66836f;
+  font-size: 34px;
+}
+
+.discovery-empty h3 {
+  margin: 0;
+  color: #33483a;
+  font-size: 16px;
+}
+
+.discovery-empty p {
+  margin: 0;
+  font-size: 12px;
+}
+
+.search-results {
+  padding-top: 34px;
+}
+
+.results-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.results-heading h2 {
+  margin: 0;
+  color: #263a2f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 30px;
+  font-weight: 500;
+}
+
+.results-heading p {
+  margin: 5px 0 0;
+  color: #849087;
+  font-size: 12px;
+}
+
+.room-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.room-card {
+  overflow: hidden;
+  border: 1px solid #e6ebe4;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 12px 35px rgba(37, 59, 47, 0.045);
+}
+
+.room-card-image {
+  position: relative;
+  height: 190px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 82% 15%, rgba(218, 174, 137, 0.36), transparent 34%),
+    linear-gradient(140deg, #dce7dc, #edf0e8);
+  color: #6a8971;
+}
+
+.room-card-image > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.room-card-image > svg {
+  width: 60px;
+  height: 60px;
+  opacity: 0.8;
+}
+
+.freshness-chip.MuiChip-root {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  max-width: calc(100% - 24px);
+  background: rgba(255, 255, 255, 0.95);
+  font-size: 10px;
+}
+
+.room-card-content {
+  padding: 17px;
+}
+
+.room-card-title {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.room-card-title h3 {
+  margin: 0;
+  color: #31483a;
+  font-size: 15px;
+}
+
+.room-card-title p {
+  margin: 5px 0 0;
+  color: #7d8981;
+  font-size: 11px;
+}
+
+.room-rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: #776b4d;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.room-rating svg {
+  color: #c89857;
+  font-size: 16px;
+}
+
+.room-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 15px;
+}
+
+.room-meta .MuiChip-root {
+  height: 25px;
+  border-color: #e6ebe4;
+  color: #64746a;
+  font-size: 10px;
+}
+
+.room-card-footer {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #edf0ea;
+}
+
+.room-price {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.room-price strong {
+  color: #244c3c;
+  font-size: 20px;
+}
+
+.room-price span,
+.room-number {
+  color: #8a958d;
+  font-size: 10px;
+}
+
+.room-number {
+  padding-bottom: 2px;
+}
+
+.room-amenities {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 13px;
+}
+
+.room-amenities span {
+  padding: 4px 8px;
+  border-radius: 20px;
+  background: #f2f5f0;
+  color: #607066;
+  font-size: 10px;
+}
+
+.results-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.results-pagination .MuiButton-root {
+  color: #315744;
+  text-transform: none;
+}
+
+.results-pagination > span {
+  color: #78857d;
+  font-size: 12px;
+}
+
+@media (max-width: 1100px) {
+  .room-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .discovery-primary-search {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 14px;
+  }
+
+  .property-detail-overview,
+  .room-detail-layout {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 16px;
+  }
+
+  .property-detail-image,
+  .room-detail-main-image {
+    min-height: 300px;
+  }
+
+  .discovery-primary-search > .MuiButton-root {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .discovery-shell {
+    width: calc(100% - 28px);
+    padding-bottom: 30px;
+  }
+
+  .discovery-header {
+    min-height: 72px;
+  }
+
+  .discovery-header .MuiButton-root {
+    font-size: 11px;
+  }
+
+  .discovery-heading {
+    padding: 12px 0 22px;
+  }
+
+  .discovery-heading h1 {
+    font-size: 39px;
+  }
+
+  .discovery-heading p {
+    font-size: 12px;
+  }
+
+  .discovery-filter-drawer .MuiDrawer-paper {
+    width: 100vw;
+    border-radius: 0;
+  }
+
+  .filter-drawer-content {
+    padding: 22px;
+  }
+
+  .property-detail-image,
+  .room-detail-main-image {
+    min-height: 220px;
+  }
+
+  .property-detail-summary h1,
+  .room-detail-summary h1 {
+    font-size: 34px;
+  }
+
+  .property-rules,
+  .property-room-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .room-detail-vacancy {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .room-detail-layout {
+    padding: 12px;
+  }
+
+  .room-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .room-card-image {
+    height: 205px;
+  }
+
+  .results-heading h2 {
+    font-size: 27px;
+  }
+
+  .results-pagination {
+    gap: 6px;
+  }
+}

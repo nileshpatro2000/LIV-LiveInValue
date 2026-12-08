@@ -1,0 +1,298 @@
+.bookings-shell {
+  width: min(1050px, calc(100% - 48px));
+  min-height: 100vh;
+  margin: 0 auto;
+  padding-bottom: 56px;
+}
+
+.bookings-header {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  min-height: 82px;
+}
+
+.bookings-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  width: fit-content;
+  color: #244c3c;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+}
+
+.bookings-brand-mark {
+  display: inline-grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border-radius: 9px;
+  background: #eaf1eb;
+}
+
+.bookings-header > .MuiButton-root {
+  color: #315744;
+  text-transform: none;
+}
+
+.bookings-intro {
+  grid-column: 1 / -1;
+  padding: 18px 0 25px;
+}
+
+.bookings-kicker {
+  color: #b77757;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 0.14em;
+}
+
+.bookings-intro h1 {
+  margin: 9px 0 7px;
+  color: #263a2f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(34px, 5vw, 52px);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+}
+
+.bookings-intro p,
+.bookings-total {
+  margin: 0;
+  color: #758279;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.bookings-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 0 0 18px;
+  color: #758279;
+  font-size: 13px;
+}
+
+.bookings-toolbar .MuiFormControl-root {
+  min-width: 230px;
+}
+
+.bookings-total {
+  margin-bottom: 18px;
+}
+
+.booking-list {
+  display: grid;
+  gap: 14px;
+}
+
+.booking-card {
+  display: grid;
+  gap: 16px;
+  padding: 22px;
+  border: 1px solid #e6ebe4;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 12px 32px rgba(37, 59, 47, 0.04);
+}
+
+.booking-card-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.booking-reference {
+  display: block;
+  overflow-wrap: anywhere;
+  color: #263a2f;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.booking-card-heading p {
+  margin: 5px 0 0;
+  color: #758279;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.booking-status-chip.MuiChip-root {
+  max-width: 240px;
+  background: #edf3ee;
+  color: #244c3c;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.booking-status-chip--rejected.MuiChip-root,
+.booking-status-chip--cancelled.MuiChip-root,
+.booking-status-chip--expired.MuiChip-root {
+  background: #f9ece8;
+  color: #8d4639;
+}
+
+.booking-status-chip--active.MuiChip-root,
+.booking-status-chip--confirmed.MuiChip-root,
+.booking-status-chip--completed.MuiChip-root {
+  background: #e6f3eb;
+  color: #236043;
+}
+
+.booking-facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+}
+
+.booking-facts div {
+  display: grid;
+  gap: 5px;
+}
+
+.booking-facts dt {
+  color: #758279;
+  font-size: 11px;
+}
+
+.booking-facts dd {
+  margin: 0;
+  color: #263a2f;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.booking-message {
+  margin: 0;
+  color: #59685f;
+  font-size: 13px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.booking-message--owner {
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #f4f7f3;
+}
+
+.booking-payment-status {
+  padding: 11px 14px;
+  border-radius: 10px;
+  background: #f4f7f3;
+}
+
+.booking-cancel-dialog p {
+  max-width: 430px;
+  margin: 0 0 16px;
+  color: #59685f;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.booking-room-link.MuiButton-root {
+  justify-self: start;
+  padding-left: 0;
+  color: #315744;
+  text-transform: none;
+}
+
+.booking-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.booking-actions .MuiButton-root,
+.bookings-pagination .MuiButton-root {
+  text-transform: none;
+}
+
+.booking-actions .MuiButton-contained {
+  background: #244c3c;
+}
+
+.booking-actions .MuiButton-outlined {
+  border-color: #d7e1d8;
+  color: #315744;
+}
+
+.bookings-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 200px;
+  color: #758279;
+}
+
+.bookings-empty {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  min-height: 250px;
+  align-content: center;
+  padding: 30px;
+  border: 1px dashed #dce5dc;
+  border-radius: 18px;
+  background: #fbfcfa;
+  text-align: center;
+}
+
+.bookings-empty > svg {
+  color: #72917c;
+  font-size: 30px;
+}
+
+.bookings-empty h2 {
+  margin: 0;
+  color: #263a2f;
+  font-size: 18px;
+}
+
+.bookings-empty p {
+  max-width: 430px;
+  margin: 0;
+  color: #758279;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.bookings-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 20px;
+  color: #758279;
+  font-size: 12px;
+}
+
+@media (max-width: 640px) {
+  .bookings-shell {
+    width: calc(100% - 32px);
+  }
+
+  .booking-card {
+    padding: 17px;
+  }
+
+  .booking-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .booking-status-chip.MuiChip-root {
+    max-width: 150px;
+    height: auto;
+  }
+
+  .booking-status-chip .MuiChip-label {
+    white-space: normal;
+  }
+}

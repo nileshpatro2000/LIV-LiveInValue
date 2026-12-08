@@ -1,0 +1,31 @@
+from collections.abc import AsyncIterator
+
+from sqlalchemy.ext.asyncio import AsyncEngine, AsyncSession, async_sessionmaker, create_async_engine
+from sqlalchemy.engine import make_url
+
+from app.core.config import Settings
+
+
+def async_database_url(database_url: str) -> str:
+    url = make_url(database_url)
+    if url.drivername == "postgresql":
+        url = url.set(drivername="postgresql+asyncpg")
+    return url.render_as_string(hide_password=False)
+
+
+def create_session_factory(
+    settings: Settings,
+) -> tuple[AsyncEngine, async_sessionmaker[AsyncSession]]:
+    engine = create_async_engine(
+        async_database_url(settings.database_url),
+        pool_pre_ping=True,
+        echo=False,
+    )
+    return engine, async_sessionmaker(engine, expire_on_commit=False)
+
+
+async def session_stream(
+    factory: async_sessionmaker[AsyncSession],
+) -> AsyncIterator[AsyncSession]:
+    async with factory() as session:
+        yield session

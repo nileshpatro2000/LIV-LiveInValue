@@ -1,0 +1,214 @@
+.booking-review-panel {
+  display: grid;
+  gap: 16px;
+  padding: 20px;
+  border: 1px solid #e6ebe4;
+  border-radius: 14px;
+  background: #fbfcfa;
+}
+
+.review-panel-heading h3 {
+  margin: 6px 0 5px;
+  color: #263a2f;
+  font-size: 17px;
+}
+
+.review-panel-heading p,
+.review-existing-summary,
+.review-readonly-note {
+  margin: 0;
+  color: #758279;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.review-kicker {
+  color: #b77757;
+  font-size: 9px;
+  font-weight: 750;
+  letter-spacing: 0.13em;
+}
+
+.booking-review-form {
+  display: grid;
+  gap: 16px;
+}
+
+.booking-review-form > .MuiButton-root {
+  justify-self: start;
+  min-width: 150px;
+  text-transform: none;
+}
+
+.review-rating-field {
+  display: grid;
+  grid-template-columns: minmax(105px, 1fr) auto minmax(65px, auto);
+  align-items: center;
+  gap: 10px;
+  color: #435449;
+  font-size: 12px;
+}
+
+.review-rating-buttons {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.review-rating-field .review-star-button.MuiIconButton-root {
+  padding: 3px;
+  color: #b8c0b9;
+}
+
+.review-rating-field .review-star-button.is-filled.MuiIconButton-root,
+.review-rating-field .review-star-button.MuiIconButton-root:hover {
+  color: #c17b38;
+}
+
+.review-rating-field small {
+  color: #758279;
+  font-size: 11px;
+  text-align: right;
+}
+
+.review-subratings {
+  display: grid;
+  gap: 9px;
+  padding: 14px;
+  border-radius: 10px;
+  background: #f3f6f1;
+}
+
+.review-loading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #758279;
+  font-size: 12px;
+}
+
+.property-reviews-section {
+  display: grid;
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.property-reviews-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.property-reviews-heading h2 {
+  margin: 7px 0 0;
+  color: #263a2f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 30px;
+  font-weight: 500;
+}
+
+.property-reviews-heading p {
+  margin: 0;
+  color: #758279;
+  font-size: 13px;
+}
+
+.property-review-list {
+  display: grid;
+  gap: 12px;
+}
+
+.property-review-card {
+  display: grid;
+  gap: 10px;
+  padding: 20px;
+  border: 1px solid #e6ebe4;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.property-review-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.property-review-card-heading strong {
+  color: #263a2f;
+  font-size: 13px;
+}
+
+.property-review-card-heading time {
+  color: #758279;
+  font-size: 11px;
+}
+
+.property-review-card .MuiRating-root {
+  color: #c17b38;
+}
+
+.property-review-comment {
+  margin: 0;
+  color: #435449;
+  font-size: 13px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.property-review-subratings {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.property-review-subratings span {
+  padding: 5px 8px;
+  border-radius: 99px;
+  background: #f3f6f1;
+  color: #59685f;
+  font-size: 10px;
+}
+
+.property-reviews-empty {
+  padding: 28px;
+  border: 1px dashed #dce5dc;
+  border-radius: 14px;
+  color: #758279;
+  text-align: center;
+}
+
+.property-reviews-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  color: #758279;
+  font-size: 12px;
+}
+
+.property-reviews-pagination .MuiButton-root {
+  text-transform: none;
+}
+
+@media (max-width: 600px) {
+  .review-rating-field {
+    grid-template-columns: 1fr auto;
+  }
+
+  .review-rating-field small {
+    grid-column: 2;
+  }
+
+  .property-reviews-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .property-review-card-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+  }
+}

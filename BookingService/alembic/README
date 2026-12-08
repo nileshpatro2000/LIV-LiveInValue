@@ -1,0 +1,2 @@
+BookingService uses its own version table in the shared database:
+booking.booking_service_alembic_version

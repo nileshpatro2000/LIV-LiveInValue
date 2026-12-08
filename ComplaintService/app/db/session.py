@@ -1,0 +1,20 @@
+from sqlalchemy.engine import make_url
+from sqlalchemy.ext.asyncio import async_sessionmaker, create_async_engine
+
+from app.core.config import Settings
+
+
+def async_database_url(database_url: str) -> str:
+    url = make_url(database_url)
+    if url.drivername == "postgresql":
+        url = url.set(drivername="postgresql+asyncpg")
+    return url.render_as_string(hide_password=False)
+
+
+def create_session_factory(settings: Settings):
+    engine = create_async_engine(
+        async_database_url(settings.database_url),
+        pool_pre_ping=True,
+        echo=False,
+    )
+    return engine, async_sessionmaker(engine, expire_on_commit=False)

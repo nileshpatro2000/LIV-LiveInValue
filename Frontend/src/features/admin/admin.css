@@ -1,0 +1,583 @@
+.admin-shell {
+  display: grid;
+  width: min(1200px, calc(100% - 48px));
+  min-height: 100vh;
+  gap: 20px;
+  margin: 0 auto;
+  padding-bottom: 56px;
+  align-content: start;
+}
+
+.admin-topbar,
+.admin-account,
+.admin-brand,
+.admin-nav,
+.admin-page-heading,
+.admin-panel-heading,
+.admin-filter-bar,
+.admin-record-card,
+.admin-record-tags,
+.admin-complaint-summary,
+.admin-pagination,
+.admin-quick-links {
+  display: flex;
+  align-items: center;
+}
+
+.admin-topbar,
+.admin-page-heading,
+.admin-panel-heading,
+.admin-record-card,
+.admin-complaint-summary {
+  justify-content: space-between;
+}
+
+.admin-topbar {
+  min-height: 76px;
+}
+
+.admin-brand {
+  gap: 10px;
+  color: #244c3c;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+}
+
+.admin-brand-mark {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  border-radius: 9px;
+  background: #eaf1eb;
+}
+
+.admin-account {
+  gap: 14px;
+  color: #59685f;
+  font-size: 12px;
+}
+
+.admin-account .MuiButton-root,
+.admin-nav .MuiButton-root,
+.admin-filter-bar .MuiButton-root,
+.admin-quick-links .MuiButton-root,
+.admin-pagination .MuiButton-root {
+  text-transform: none;
+}
+
+.admin-nav {
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 8px;
+  border: 1px solid #e6ebe4;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.admin-nav .MuiButton-root {
+  min-height: 42px;
+  color: #59685f;
+}
+
+.admin-nav .MuiButton-root.is-active {
+  background: #edf3ee;
+  color: #244c3c;
+  font-weight: 700;
+}
+
+.admin-page-heading {
+  gap: 24px;
+  padding: 16px 0 8px;
+}
+
+.admin-eyebrow {
+  color: #b77757;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 0.14em;
+}
+
+.admin-page-heading h1 {
+  margin: 8px 0 6px;
+  color: #263a2f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+}
+
+.admin-page-heading p,
+.admin-panel-heading p {
+  margin: 0;
+  color: #758279;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.admin-page-heading > .MuiChip-root {
+  flex-shrink: 0;
+}
+
+.admin-metric-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.admin-metric-card {
+  display: grid;
+  min-height: 132px;
+  gap: 7px;
+  align-content: start;
+  padding: 19px;
+  border: 1px solid #e6ebe4;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 9px 24px rgba(37, 59, 47, 0.035);
+}
+
+.admin-metric-label {
+  color: #758279;
+  font-size: 12px;
+}
+
+.admin-metric-card > strong {
+  color: #244c3c;
+  font-size: clamp(23px, 3vw, 31px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.admin-metric-card > small {
+  color: #869188;
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.admin-metric-icon {
+  color: #66836f;
+}
+
+.admin-panel {
+  display: grid;
+  gap: 20px;
+  padding: 23px;
+  border: 1px solid #e6ebe4;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.admin-panel-heading {
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.admin-panel-heading h2 {
+  margin: 0 0 5px;
+  color: #263a2f;
+  font-size: 19px;
+}
+
+.admin-panel-heading .MuiFormControl-root {
+  min-width: 150px;
+}
+
+.admin-split-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.admin-split-grid h3 {
+  margin: 0 0 16px;
+  color: #435449;
+  font-size: 14px;
+}
+
+.admin-bar-list {
+  display: grid;
+  gap: 13px;
+}
+
+.admin-bar-row {
+  display: grid;
+  gap: 7px;
+}
+
+.admin-bar-row > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: #59685f;
+  font-size: 12px;
+}
+
+.admin-bar-row strong {
+  color: #344a3c;
+}
+
+.admin-bar-track {
+  display: block;
+  height: 7px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #eef1ed;
+}
+
+.admin-bar-track > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #5f9273, #b8a47a);
+}
+
+.admin-muted,
+.admin-result-count {
+  color: #758279;
+  font-size: 12px;
+}
+
+.admin-quick-links {
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.admin-filter-bar {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.admin-filter-bar .MuiFormControl-root {
+  min-width: 170px;
+  flex: 1;
+}
+
+.admin-result-count {
+  margin-top: 2px;
+}
+
+.admin-record-list,
+.admin-complaint-list {
+  display: grid;
+  gap: 11px;
+}
+
+.admin-record-card {
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 17px;
+  border: 1px solid #e6ebe4;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.admin-record-copy {
+  min-width: 230px;
+  flex: 1;
+}
+
+.admin-record-copy h2 {
+  margin: 0 0 5px;
+  color: #263a2f;
+  font-size: 15px;
+}
+
+.admin-record-copy p {
+  margin: 0 0 5px;
+  color: #59685f;
+  font-size: 12px;
+}
+
+.admin-record-copy > span {
+  display: block;
+  color: #89938b;
+  font-size: 10px;
+  overflow-wrap: anywhere;
+}
+
+.admin-record-tags {
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.admin-record-card > .MuiButton-root {
+  text-transform: none;
+}
+
+.admin-complaint-card.MuiAccordion-root {
+  overflow: hidden;
+  border: 1px solid #e6ebe4;
+  border-radius: 13px;
+  box-shadow: none;
+}
+
+.admin-complaint-card.MuiAccordion-root::before {
+  display: none;
+}
+
+.admin-complaint-summary {
+  width: 100%;
+  gap: 18px;
+}
+
+.admin-complaint-summary > div:first-child {
+  display: grid;
+  gap: 5px;
+}
+
+.admin-complaint-summary strong {
+  color: #263a2f;
+  font-size: 14px;
+}
+
+.admin-complaint-summary span {
+  color: #758279;
+  font-size: 11px;
+}
+
+.admin-complaint-detail {
+  display: grid;
+  gap: 16px;
+}
+
+.admin-complaint-description {
+  margin: 0;
+  color: #435449;
+  font-size: 13px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.admin-complaint-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  color: #758279;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.admin-complaint-detail h4 {
+  margin: 0 0 9px;
+  color: #344a3c;
+  font-size: 13px;
+}
+
+.admin-attachment-link {
+  display: block;
+  margin: 7px 0;
+  color: #315744;
+  font-size: 12px;
+}
+
+.admin-history-list {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding-left: 20px;
+}
+
+.admin-history-list li {
+  color: #435449;
+  font-size: 12px;
+}
+
+.admin-history-list li > span {
+  display: block;
+  margin-top: 4px;
+  color: #758279;
+  font-size: 10px;
+}
+
+.admin-history-list p {
+  margin: 6px 0 0;
+  line-height: 1.5;
+}
+
+.admin-action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.admin-action-row .MuiButton-root {
+  text-transform: none;
+}
+
+.admin-pagination {
+  justify-content: center;
+  gap: 14px;
+  color: #758279;
+  font-size: 12px;
+}
+
+.admin-empty {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  padding: 36px;
+  border: 1px dashed #dce5dc;
+  border-radius: 15px;
+  color: #758279;
+  text-align: center;
+}
+
+.admin-empty > svg {
+  color: #66836f;
+}
+
+.admin-empty h2 {
+  margin: 0;
+  color: #263a2f;
+  font-size: 17px;
+}
+
+.admin-empty p {
+  margin: 0;
+  font-size: 12px;
+}
+
+.admin-loading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 60px;
+  color: #758279;
+  font-size: 13px;
+}
+
+.admin-period-filter {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.admin-period-filter .MuiFormControl-root {
+  min-width: 165px;
+}
+
+.admin-period-filter .MuiButton-root {
+  min-height: 40px;
+  text-transform: none;
+}
+
+.admin-table-wrap {
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  text-align: left;
+}
+
+.admin-table th {
+  padding: 10px;
+  color: #758279;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.admin-table td {
+  padding: 12px 10px;
+  border-top: 1px solid #edf0ec;
+  color: #435449;
+  white-space: nowrap;
+}
+
+.admin-table td small {
+  display: block;
+  margin-top: 4px;
+  color: #89938b;
+  font-size: 10px;
+}
+
+.admin-dialog-content {
+  display: grid;
+  min-width: min(420px, 75vw);
+  gap: 16px;
+  padding-top: 12px !important;
+}
+
+.admin-dialog-content > p {
+  margin: 0;
+  color: #758279;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.admin-dialog-content .MuiAlert-root {
+  font-size: 12px;
+}
+
+.admin-dialog-content + .MuiDialogActions-root .MuiButton-root {
+  text-transform: none;
+}
+
+@media (max-width: 760px) {
+  .admin-shell {
+    width: calc(100% - 30px);
+    gap: 15px;
+  }
+
+  .admin-nav {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
+
+  .admin-nav .MuiButton-root {
+    flex-shrink: 0;
+  }
+
+  .admin-metric-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .admin-split-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-record-card {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-account > span {
+    display: none;
+  }
+
+  .admin-page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .admin-metric-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-filter-bar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .admin-filter-bar .MuiFormControl-root {
+    width: 100%;
+  }
+
+  .admin-complaint-summary {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .admin-period-filter {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}

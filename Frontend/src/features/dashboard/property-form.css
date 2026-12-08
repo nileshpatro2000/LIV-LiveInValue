@@ -1,0 +1,181 @@
+.property-form-intro {
+  margin: 24px 0 20px;
+}
+
+.property-form-intro h1 {
+  margin: 8px 0;
+  color: #263a2f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+}
+
+.property-form-intro p {
+  margin: 0;
+  color: #7c8980;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.property-form-card {
+  display: grid;
+  gap: 20px;
+  padding: clamp(20px, 4vw, 34px);
+  border: 1px solid #e6ebe4;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 12px 35px rgba(37, 59, 47, 0.045);
+}
+
+.property-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.property-form-grid > .MuiTextField-root {
+  min-width: 0;
+}
+
+.property-form-description {
+  grid-column: 1 / -1;
+}
+
+.property-image-picker.MuiButton-root {
+  min-height: 56px;
+  justify-self: start;
+  border-color: #dce5dc;
+  color: #315744;
+  text-transform: none;
+}
+
+.property-image-step {
+  display: grid;
+  gap: 20px;
+  padding: clamp(20px, 4vw, 34px);
+  border: 1px solid #e6ebe4;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 12px 35px rgba(37, 59, 47, 0.045);
+}
+
+.property-image-step h2 {
+  margin: 0 0 8px;
+  color: #31483a;
+  font-size: 19px;
+}
+
+.property-image-step p {
+  max-width: 700px;
+  margin: 0;
+  color: #7c8980;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.property-selected-images {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.property-selected-images li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  color: #56685b;
+  background: #f5f8f5;
+  font-size: 12px;
+}
+
+.property-selected-images li span:first-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.property-uploaded-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.property-uploaded-images figure {
+  position: relative;
+  height: 140px;
+  overflow: hidden;
+  margin: 0;
+  border-radius: 12px;
+  background: #edf3ee;
+}
+
+.property-uploaded-images img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.property-uploaded-images figcaption {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  left: 8px;
+  padding: 6px 8px;
+  border-radius: 7px;
+  color: #fff;
+  background: rgba(29, 67, 52, 0.82);
+  font-size: 10px;
+}
+
+.property-upload-progress {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #56685b;
+  font-size: 12px;
+}
+
+.property-draft-note.MuiAlert-root {
+  align-items: center;
+  border-radius: 12px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.property-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.property-form-actions .MuiButton-root {
+  text-transform: none;
+}
+
+@media (max-width: 620px) {
+  .property-form-intro {
+    margin-top: 20px;
+  }
+
+  .property-form-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .property-form-description {
+    grid-column: auto;
+  }
+
+  .property-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .property-form-actions .MuiButton-root {
+    width: 100%;
+  }
+}

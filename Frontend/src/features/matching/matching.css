@@ -1,0 +1,465 @@
+.matching-shell {
+  padding-bottom: 56px;
+}
+
+.matching-preferences,
+.comparison-panel {
+  padding: 22px;
+  border: 1px solid #e6ebe4;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 12px 35px rgba(37, 59, 47, 0.045);
+}
+
+.matching-section-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.matching-section-heading h2 {
+  margin: 8px 0 0;
+  color: #263a2f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 26px;
+  font-weight: 500;
+}
+
+.matching-section-heading p {
+  margin: 6px 0 0;
+  color: #78857d;
+  font-size: 12px;
+}
+
+.matching-fields-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.matching-fields-grid .MuiInputBase-root {
+  background: #fff;
+}
+
+.matching-strict-budget {
+  margin: 12px 0 8px;
+  color: #52685a;
+  font-size: 13px;
+}
+
+.matching-choice-group {
+  min-width: 0;
+  margin: 14px 0 0;
+  padding: 12px 14px 14px;
+  border: 1px solid #e6ebe4;
+  border-radius: 13px;
+}
+
+.matching-choice-group legend {
+  padding: 0 6px;
+  color: #33483a;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.matching-choice-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 15px;
+}
+
+.matching-choice-list .MuiFormControlLabel-root,
+.matching-strict-budget.MuiFormControlLabel-root {
+  margin-right: 10px;
+}
+
+.matching-choice-list .MuiFormControlLabel-label,
+.matching-amenity-row .MuiFormControlLabel-label {
+  color: #627268;
+  font-size: 12px;
+}
+
+.matching-help {
+  margin: 0 0 8px;
+  color: #879289;
+  font-size: 11px;
+}
+
+.matching-amenities-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px 16px;
+}
+
+.matching-amenity-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+  min-width: 0;
+  padding: 4px 8px;
+  border-radius: 9px;
+  background: #f7f9f5;
+}
+
+.matching-amenity-row > span {
+  overflow: hidden;
+  color: #52685a;
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.matching-amenity-row .MuiFormControlLabel-root {
+  margin: 0;
+  flex: 0 0 auto;
+}
+
+.matching-submit.MuiButton-root {
+  min-height: 48px;
+  margin-top: 20px;
+  padding-inline: 20px;
+  background: #244c3c;
+  text-transform: none;
+}
+
+.matching-submit.MuiButton-root:hover {
+  background: #17382c;
+}
+
+.matching-results-section {
+  padding-top: 38px;
+}
+
+.matching-results-section > .matching-section-heading {
+  align-items: center;
+}
+
+.matching-results-section > .matching-section-heading .MuiButton-root {
+  min-height: 44px;
+  border-color: #dce5dc;
+  color: #315744;
+  text-transform: none;
+}
+
+.matching-results-list {
+  display: grid;
+  gap: 16px;
+}
+
+.matching-result-card {
+  padding: 20px;
+  border: 1px solid #e6ebe4;
+  border-radius: 17px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(37, 59, 47, 0.035);
+}
+
+.matching-result-topline,
+.matching-result-title,
+.matching-score-row-heading,
+.matching-result-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.matching-rank {
+  color: #b77757;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.matching-score {
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #edf3ee;
+  color: #244c3c;
+  font-size: 14px;
+  font-weight: 750;
+}
+
+.matching-result-title {
+  justify-content: flex-start;
+  margin-top: 15px;
+}
+
+.matching-result-icon,
+.comparison-property-icon {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #edf3ee;
+  color: #315744;
+}
+
+.matching-result-icon svg,
+.comparison-property-icon svg {
+  font-size: 21px;
+}
+
+.matching-result-title > div:nth-child(2) {
+  flex: 1;
+}
+
+.matching-result-title h3 {
+  margin: 0;
+  color: #31483a;
+  font-size: 17px;
+}
+
+.matching-result-title p {
+  margin: 5px 0 0;
+  color: #7d8981;
+  font-size: 11px;
+}
+
+.matching-result-card .room-meta {
+  margin-top: 13px;
+}
+
+.matching-result-price {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-top: 15px;
+  padding-top: 13px;
+  border-top: 1px solid #edf0ea;
+}
+
+.matching-result-price strong {
+  color: #244c3c;
+  font-size: 21px;
+}
+
+.matching-result-price span {
+  color: #8a958d;
+  font-size: 10px;
+}
+
+.matching-score-breakdown {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 20px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #edf0ea;
+}
+
+.matching-score-breakdown h4 {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: #33483a;
+  font-size: 13px;
+}
+
+.matching-score-row-heading strong,
+.matching-score-row-heading span {
+  color: #536b5b;
+  font-size: 10px;
+}
+
+.matching-score-row-heading span {
+  font-weight: 700;
+}
+
+.matching-score-track {
+  height: 5px;
+  margin-top: 7px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #edf0ea;
+}
+
+.matching-score-track > span {
+  height: 100%;
+  display: block;
+  border-radius: inherit;
+  background: #64866d;
+}
+
+.matching-score-row p {
+  margin: 5px 0 0;
+  color: #7d8981;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.matching-result-actions {
+  flex-wrap: wrap;
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid #edf0ea;
+}
+
+.matching-result-actions .MuiFormControlLabel-root {
+  margin-left: -8px;
+  color: #52685a;
+}
+
+.matching-result-actions .MuiFormControlLabel-label,
+.matching-result-actions .MuiButton-root {
+  font-size: 11px;
+  text-transform: none;
+}
+
+.matching-result-actions .MuiButton-root {
+  color: #315744;
+}
+
+.comparison-panel {
+  overflow-x: auto;
+}
+
+.comparison-table {
+  width: 100%;
+  min-width: 640px;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+.comparison-table th:first-child {
+  width: 22%;
+}
+
+.comparison-column-heading {
+  height: 155px;
+  padding: 12px;
+  border-bottom: 1px solid #edf0ea;
+  color: #52685a;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: left;
+  vertical-align: bottom;
+}
+
+.comparison-property-cell {
+  padding: 0;
+  border-left: 1px solid #edf0ea;
+  text-align: left;
+  vertical-align: top;
+}
+
+.comparison-property-heading {
+  min-height: 155px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  padding: 12px;
+  border-bottom: 1px solid #edf0ea;
+}
+
+.comparison-label-column .comparison-property-heading {
+  justify-content: flex-end;
+  color: #52685a;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.comparison-property-heading h2 {
+  margin: 7px 0 0;
+  color: #31483a;
+  font-size: 15px;
+}
+
+.comparison-property-heading p {
+  margin: 0;
+  color: #7d8981;
+  font-size: 10px;
+}
+
+.comparison-property-heading .MuiButton-root {
+  margin: auto 0 0 -7px;
+  color: #315744;
+  font-size: 10px;
+  text-transform: none;
+}
+
+.comparison-row-label,
+.comparison-value {
+  height: 54px;
+  padding: 10px 12px;
+  border-bottom: 1px solid #edf0ea;
+  color: #33483a;
+  font-size: 11px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.comparison-row-label {
+  color: #607066;
+  font-weight: 500;
+}
+
+.comparison-match-score {
+  color: #244c3c;
+  font-size: 16px;
+}
+
+@media (max-width: 760px) {
+  .matching-preferences,
+  .comparison-panel {
+    padding: 16px;
+  }
+
+  .matching-fields-grid,
+  .matching-amenities-list,
+  .matching-score-breakdown {
+    grid-template-columns: 1fr;
+  }
+
+  .matching-score-breakdown h4 {
+    grid-column: auto;
+  }
+
+  .matching-results-section > .matching-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .matching-result-card {
+    padding: 15px;
+  }
+
+  .matching-amenity-row {
+    flex-wrap: wrap;
+  }
+
+  .comparison-property-heading {
+    min-height: 130px;
+  }
+
+  .comparison-column-heading {
+    height: 130px;
+  }
+}
+
+@media (max-width: 600px) {
+  .matching-section-heading {
+    flex-direction: column;
+  }
+
+  .matching-result-title {
+    align-items: flex-start;
+  }
+
+  .matching-result-title .room-rating {
+    margin-left: auto;
+  }
+
+  .matching-result-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

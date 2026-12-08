@@ -1,0 +1,181 @@
+text,label
+Wi-Fi disconnects every evening in my room,WIFI
+There is no internet connection since last night,WIFI
+The router keeps restarting and the network drops,WIFI
+Broadband speed is too slow for video calls,WIFI
+The wireless signal does not reach the upstairs room,WIFI
+Internet access stopped working after the router lights turned red,WIFI
+The hostel network asks me to sign in again every few minutes,WIFI
+Wi-fi coverage is unreliable in the common study area,WIFI
+The connection to the internet is unavailable on my floor,WIFI
+Our router needs attention because devices cannot connect,WIFI
+The bathroom tap has no water this morning,WATER
+There is a leak under the kitchen sink,WATER
+The shower has very low water pressure,WATER
+Water is collecting near the washroom drain,WATER
+The overhead tank did not supply water today,WATER
+The pipe beside my room is dripping continuously,WATER
+Hot water is not available in the shared bathroom,WATER
+The tap water looks cloudy and has an unusual smell,WATER
+The bathroom flush is not refilling with water,WATER
+Water is entering the corridor from a broken pipe,WATER
+The lights went out and the room has no power,ELECTRICITY
+An electrical outlet is sparking when used,ELECTRICITY
+The circuit breaker keeps tripping in the kitchen,ELECTRICITY
+The ceiling fan stopped after a voltage fluctuation,ELECTRICITY
+The power supply is unavailable on the third floor,ELECTRICITY
+One socket is loose and does not provide electricity,ELECTRICITY
+The corridor lights flicker throughout the night,ELECTRICITY
+There is a burning smell near the electrical panel,ELECTRICITY
+The room's switchboard is not working properly,ELECTRICITY
+The backup generator did not start during the outage,ELECTRICITY
+The shared kitchen floor is dirty and sticky,CLEANLINESS
+Garbage has not been collected from the hallway,CLEANLINESS
+There are insects near the food storage shelf,CLEANLINESS
+Mold is growing on the bathroom wall,CLEANLINESS
+The common washroom needs cleaning,CLEANLINESS
+Dust and debris have collected under the beds,CLEANLINESS
+The bins are overflowing near the entrance,CLEANLINESS
+The room smells unpleasant after cleaning,CLEANLINESS
+I found pests around the kitchen sink,CLEANLINESS
+The dining tables are not being wiped after meals,CLEANLINESS
+Dinner was served cold in the dining hall,FOOD
+The breakfast menu has not been followed,FOOD
+The meal portions are too small for residents,FOOD
+The kitchen is out of drinking water during lunch,FOOD
+Vegetarian meals were not provided as requested,FOOD
+The food delivery arrived much later than scheduled,FOOD
+The dining area ran out of dinner before my turn,FOOD
+The meals have been overly salty this week,FOOD
+Please review the quality of the lunch served today,FOOD
+The kitchen did not prepare the announced evening meal,FOOD
+The wardrobe door is broken and needs repair,MAINTENANCE
+The window latch does not close properly,MAINTENANCE
+The desk chair is damaged in my room,MAINTENANCE
+The elevator is making a loud mechanical noise,MAINTENANCE
+The room lock needs maintenance because the handle is loose,MAINTENANCE
+The ceiling has a crack that should be inspected,MAINTENANCE
+The washing machine stopped during its cycle,MAINTENANCE
+The mattress frame is damaged and unstable,MAINTENANCE
+The bathroom exhaust fan requires repair,MAINTENANCE
+The common door hinge is broken,MAINTENANCE
+The main entrance was left unlocked overnight,SECURITY
+An unknown visitor entered the residential floor,SECURITY
+My room key no longer opens the door,SECURITY
+The security camera at the entrance is not recording,SECURITY
+The gate guard is absent during the evening shift,SECURITY
+Someone tried to open my door while I was inside,SECURITY
+The door lock is damaged and the room cannot be secured,SECURITY
+The access card reader is not accepting resident cards,SECURITY
+Please check the broken lock on the side entrance,SECURITY
+The building entrance was not monitored last night,SECURITY
+Loud music from the next room kept me awake,NOISE
+Construction noise starts early every morning,NOISE
+Residents are talking loudly in the corridor after quiet hours,NOISE
+The generator is making noise near the sleeping area,NOISE
+The common room television volume is too high,NOISE
+Repeated banging sounds are coming from the upstairs room,NOISE
+The hallway is noisy late at night,NOISE
+The water pump creates a loud vibration,NOISE
+Please remind residents to keep the music down,NOISE
+There is a continuous humming sound near my bed,NOISE
+I would like to update the spelling of my name,OTHER
+Please tell me when the monthly notice will be posted,OTHER
+I have a question about the visitor registration process,OTHER
+The notice board has an outdated event announcement,OTHER
+Can I receive a copy of the residence rules,OTHER
+I need information about the location of the parcel desk,OTHER
+Please clarify the schedule for the next resident meeting,OTHER
+I would like to know how to request a room change,OTHER
+The posted contact list has an incorrect office extension,OTHER
+Please explain the process for reporting a lost item,OTHER
+WiFi network drops whenever I join a video call,WIFI
+The WiFi router is not providing internet to my room,WIFI
+The wireless internet keeps disconnecting across the floor,WIFI
+Internet connection from the WiFi access point is weak,WIFI
+Please repair the WiFi router because internet is down,WIFI
+Network signal and WiFi are unavailable in the study room,WIFI
+My room cannot connect to the wireless internet,WIFI
+Internet speed on the WiFi network is too slow,WIFI
+The broadband router is not broadcasting the network,WIFI
+WiFi is offline and no resident can use the internet,WIFI
+Water supply has stopped in the residence today,WATER
+The water pipe is leaking outside my bedroom,WATER
+Please fix the water pressure in the shower,WATER
+There is no running water in the shared bathroom,WATER
+The water heater is not supplying hot water,WATER
+Water from the ceiling is dripping into the hallway,WATER
+The water drain in the washroom is blocked,WATER
+The kitchen tap has a continuous water leak,WATER
+The building water tank needs to be refilled,WATER
+Residents have no water for washing this morning,WATER
+Electricity is unavailable in several rooms,ELECTRICITY
+The electrical wiring near the socket is sparking,ELECTRICITY
+Please restore power to the hallway lights,ELECTRICITY
+My room has no electricity after the breaker tripped,ELECTRICITY
+The electric fan stopped working during the outage,ELECTRICITY
+An electrical switch is giving off a burning smell,ELECTRICITY
+The power supply keeps failing in the residence,ELECTRICITY
+The electrical panel is making a crackling sound,ELECTRICITY
+Electricity has gone out on the upper floor,ELECTRICITY
+The room outlet does not have any electrical power,ELECTRICITY
+The room is dirty and needs thorough cleaning,CLEANLINESS
+Please clean the dirty floor in the dining area,CLEANLINESS
+Unclean dishes are being left in the common kitchen,CLEANLINESS
+The bathroom is not clean after the morning service,CLEANLINESS
+Dirty laundry and trash have accumulated in the corridor,CLEANLINESS
+The cleaners missed the common room again,CLEANLINESS
+There is dirt and dust across the bedroom shelves,CLEANLINESS
+The waste bins need to be emptied and cleaned,CLEANLINESS
+The kitchen counter is dirty and attracts insects,CLEANLINESS
+The shared washroom cleaning schedule is not being followed,CLEANLINESS
+The food served for lunch was cold and tasteless,FOOD
+Please improve the food quality in the dining hall,FOOD
+The evening meal was not ready at the scheduled time,FOOD
+Residents did not receive the promised breakfast meal,FOOD
+The food portion served at dinner was very small,FOOD
+The kitchen meal did not include the announced vegetables,FOOD
+The dining hall food was too spicy to eat,FOOD
+There was not enough food for everyone at lunch,FOOD
+The food menu has not changed for several weeks,FOOD
+The meal was delivered to the wrong residence floor,FOOD
+The broken desk needs a maintenance repair,MAINTENANCE
+Please send maintenance to repair the wardrobe door,MAINTENANCE
+The bathroom door handle is broken and needs fixing,MAINTENANCE
+The room window is damaged and will not close,MAINTENANCE
+Maintenance should inspect the loose ceiling fan,MAINTENANCE
+The elevator repair has not been completed,MAINTENANCE
+The damaged chair in my room needs maintenance,MAINTENANCE
+Please repair the broken shower handle,MAINTENANCE
+The common area furniture is broken and unstable,MAINTENANCE
+The residence maintenance team has not fixed the door,MAINTENANCE
+Security at the main gate needs attention,SECURITY
+The front door lock is broken and creates a security risk,SECURITY
+Please check the security guard schedule at night,SECURITY
+My room key is missing and I need a replacement,SECURITY
+An unknown person entered through the unsecured gate,SECURITY
+The security camera is not working near the entrance,SECURITY
+The door lock does not keep the room secure,SECURITY
+Please improve security patrols around the property,SECURITY
+My access key card stopped working at the gate,SECURITY
+The residence security team did not check visitor access,SECURITY
+Noise from loud music is disturbing residents,NOISE
+Please reduce the noise in the hallway at night,NOISE
+The loud television can be heard from my room,NOISE
+Construction noise is disrupting the morning quiet hours,NOISE
+There is loud talking and noise outside the bedrooms,NOISE
+The generator noise continues late into the night,NOISE
+Please ask residents to keep noise levels low,NOISE
+The noise from the water pump is very loud,NOISE
+Music and shouting are creating a disturbance after hours,NOISE
+The room above is making repeated loud noises,NOISE
+I have a general question about the residence notice,OTHER
+Please provide information about the upcoming resident meeting,OTHER
+The office notice contains an incorrect date,OTHER
+I need help understanding the parcel collection process,OTHER
+Can you share information about the available room options,OTHER
+Please update the resident information board,OTHER
+I would like to ask about the process for submitting a request,OTHER
+The residence office phone number on the notice is wrong,OTHER
+Please clarify the information in the welcome guide,OTHER
+I have a question about the community event schedule,OTHER
